@@ -1,6 +1,12 @@
 FOS-Ansible Introduction
 ========================
 
+.. warning::
+
+   **DEPRECATED:** This repository (``brocade/ansible``) is deprecated and
+   will no longer receive updates. For the brocade.fos collection release **v3.0.0 and above**,
+   please use the new repository: https://github.com/brocade/brocade.fos/
+
 This repository provides reference example Modules & Playbooks for
 Ansible to manage Fibre Channel switches running different FOS versions.
 Please refer CHANGELOG.rst for release specific details.
