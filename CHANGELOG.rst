@@ -5,6 +5,11 @@ Changelog
 FOS-Ansible Changelog captures the modifications that are done in the specific FOS Ansible release.
 
 *************************
+Deprecation notice
+*************************
+- This repository is deprecated. brocade.fos release v3.0.0 and above is available at https://github.com/brocade/brocade.fos/
+
+*************************
 FOS-Ansible 2.1.0 release
 *************************
 - Issue #134: Add support for license operations
